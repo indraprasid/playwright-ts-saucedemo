@@ -8,9 +8,8 @@ test('Successful Login', async ({ page }) => {
 
   const loginPage = new LoginPage(page);
 
-  await loginPage.navigate(
-    'https://www.saucedemo.com'
-  );
+  await loginPage.navigate();
+  //console.log(page.url());
 
   await loginPage.login(
     users.standard.username,
