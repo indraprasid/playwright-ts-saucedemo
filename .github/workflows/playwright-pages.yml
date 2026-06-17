@@ -59,3 +59,9 @@ jobs:
       - name: Deploy Report
         id: deployment
         uses: actions/deploy-pages@v4
+
+      - name: Add Deployment Summary
+        run: |
+            echo "## Playwright Report Published" >> $GITHUB_STEP_SUMMARY
+            echo "Report URL:" >> $GITHUB_STEP_SUMMARY
+            echo "${{ steps.deployment.outputs.page_url }}" >> $GITHUB_STEP_SUMMARY
