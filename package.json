@@ -4,12 +4,10 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "test:dev": 
-      "cross-env TEST_ENV=dev npx playwright test",
-    "test:staging": 
-      "cross-env TEST_ENV=staging npx playwright test",
-    "test:prod": 
-      "cross-env TEST_ENV=prod npx playwright test"
+    "setup": "npm ci && playwright install",
+    "test:dev": "cross-env TEST_ENV=dev npx playwright test",
+    "test:staging": "cross-env TEST_ENV=staging npx playwright test",
+    "test:prod": "cross-env TEST_ENV=prod npx playwright test"
   },
   "keywords": [],
   "author": "",
